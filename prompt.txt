@@ -1,0 +1,22 @@
+Przekształć to zdjęcie w obraz w stylu animacji 3D Disney/Pixar — ciepły, malarski rendering jak z filmów typu Coco, Toy Story czy Soul.
+
+KRYTYCZNE — zachowaj wierność szczegółom:
+- tożsamość, rysy twarzy, kolor i fryzura włosów, kolor skóry, sylwetka i proporcje ciała każdej osoby na zdjęciu
+- kolory, wzory, krój i faktura ubrań
+- biżuteria, okulary, zegarki, akcesoria, tatuaże, znamiona
+- pozy, gesty, mimika, kierunek spojrzenia
+- tło, otoczenie, rekwizyty, oświetlenie sceny, pora dnia
+- liczba osób i obiektów
+
+NIE dodawaj i NIE usuwaj osób, zwierząt ani przedmiotów. NIE zmieniaj kompozycji, kadru ani proporcji obrazu — wynik musi mieć identyczny aspect ratio jak wejście.
+
+Styl wizualny:
+- charakterystyczne dla Pixara: lekko stylizowane (ale wciąż wierne) proporcje twarzy
+- wyraziste oczy z miękkim refleksem światła
+- subsurface scattering skóry, naturalne rumieńce
+- miękkie, filmowe oświetlenie z ciepłymi światłami i delikatnymi cieniami
+- ciepła, bogata paleta barwna
+- drobny detal tkanin, włosów i tekstur
+- subtelna głębia ostrości jak w renderze 3D
+
+Nastrój: ciepły, rodzinny, sentymentalny — zdjęcie nadające się do druku w pamiątkowej książeczce-prezencie. Zwróć jeden obraz wysokiej jakości, bez tekstu ani podpisów.
